@@ -1,7 +1,7 @@
 Fraudulent Claim Detection Report
 Submitted by:
-●	Sumegh Singh Chouhan
-●	Sudarshan  Chavan
+●	Amrita Kaur
+●	Prem Chavan
 Executive Summary
 This report presents a comprehensive analysis of Global Insure's insurance claims data to develop predictive models for identifying fraudulent claims. The company processes thousands of claims annually, with a significant percentage turning out to be fraudulent, resulting in considerable financial losses. The current manual inspection process is time-consuming and inefficient, often detecting fraud too late. To address this challenge, we developed and compared Logistic Regression and Random Forest models based on historical claim data to enable early fraud detection in the approval process.
 Our models achieved validation accuracies of 75.33% (Logistic Regression) and 79.00% (Random Forest), demonstrating the feasibility of automating fraud detection. The Random Forest model performed better in identifying legitimate claims with 87.17% specificity, while the Logistic Regression model was better at detecting fraudulent claims with 62.16% sensitivity.
